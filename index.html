@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sasha — Aerospace Engineer</title>
+  <meta name="description" content="Engineering portfolio of Sasha, aerospace engineer: projects, videos and photos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Animated starfield (drawn by script.js) -->
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <div class="wrap">
+
+    <!-- ============ HEADER / NAV ============ -->
+    <header class="site-header">
+      <a href="#top" class="brand">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="14" cy="14" r="4"/><ellipse cx="14" cy="14" rx="12" ry="5" transform="rotate(-25 14 14)"/></svg>
+        <span>Sasha</span>
+      </a>
+      <nav aria-label="Main">
+        <a href="#projects">Projects</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+
+      <!-- ============ HERO ============ -->
+      <section id="top" class="hero">
+        <div class="hero-text">
+          <p class="eyebrow">AEROSPACE ENGINEER</p>
+          <h1>Engineering things that leave the ground.</h1>
+          <p class="lead">I'm Sasha, an aerospace engineer working across robotics, dynamics and design. <!-- EDIT: your focus and what you're looking for next --></p>
+          <div class="actions">
+            <a href="#projects" class="btn btn-primary">View projects</a>
+            <a href="#contact" class="btn btn-ghost">Résumé &amp; contact</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 360 360" fill="none">
+            <circle cx="180" cy="180" r="38" fill="#0F1830" stroke="#3A4B72" stroke-width="1.5"/>
+            <circle cx="180" cy="180" r="38" stroke="var(--accent)" stroke-opacity="0.35" stroke-width="8"/>
+            <ellipse cx="180" cy="180" rx="150" ry="58" stroke="#2A3550" stroke-width="1.2" transform="rotate(-22 180 180)"/>
+            <ellipse cx="180" cy="180" rx="110" ry="110" stroke="#1E2740" stroke-dasharray="2 6"/>
+            <ellipse cx="180" cy="180" rx="168" ry="96" stroke="#24304C" transform="rotate(34 180 180)"/>
+            <g class="orbit">
+              <circle cx="290" cy="180" r="5" fill="var(--accent)"/>
+              <circle cx="290" cy="180" r="12" stroke="var(--accent)" stroke-opacity="0.4"/>
+            </g>
+          </svg>
+        </div>
+      </section>
+
+      <!-- ============ FEATURED PROJECT ============ -->
+      <section id="projects" class="section">
+        <p class="eyebrow">01 — FEATURED PROJECT</p>
+        <h2>Robot arm forward kinematics — ROB 380</h2>
+        <div class="featured">
+          <div class="video-frame">
+            <!-- To swap the video, replace the files in /assets and update src/poster -->
+            <video controls playsinline preload="metadata" poster="assets/fk-rob380-poster.jpg">
+              <source src="assets/fk-rob380.mp4" type="video/mp4">
+              Your browser can't play this video. <a href="assets/fk-rob380.mp4">Download it instead.</a>
+            </video>
+          </div>
+          <div class="featured-info">
+            <p>A multi-joint robot arm driven through target poses computed with forward kinematics, with a live 3D visualization of the arm running alongside on the laptop. <!-- EDIT: describe the goal, your approach and your role --></p>
+            <dl>
+              <dt>COURSE</dt><dd>ROB 380</dd>
+              <dt>ROLE</dt><dd>[Your role]</dd>
+              <dt>TOOLS</dt><dd>[e.g. Python, ROS, MATLAB]</dd>
+              <dt>RESULT</dt><dd>[Key outcome]</dd>
+            </dl>
+            <div class="link-row">
+              <a href="assets/fk-rob380.mp4" class="btn-small">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 5v14l11-7z"/></svg>
+                Full-size video
+              </a>
+              <a href="#" class="btn-small"><!-- EDIT: link to your code repo -->
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>
+                Code
+              </a>
+              <a href="#" class="btn-small"><!-- EDIT: link to a report PDF, e.g. assets/report.pdf -->
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4"/></svg>
+                Report (PDF)
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ MORE PROJECTS ============ -->
+      <!-- Copy an <article class="card"> block to add a project; delete one to remove it. -->
+      <section class="section">
+        <p class="eyebrow">02 — MORE PROJECTS</p>
+        <h2>Selected work</h2>
+        <div class="card-grid">
+
+          <article class="card">
+            <!-- Replace this div with: <img src="assets/your-photo.jpg" alt="Describe the photo"> -->
+            <div class="placeholder">Project photo</div>
+            <div class="card-body">
+              <h3>[Project title]</h3>
+              <p>[One-line summary of the work and your contribution.]</p>
+              <div class="tags"><span>Propulsion</span><span>CFD</span></div>
+              <a href="#" class="more">View project →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="placeholder">Project photo</div>
+            <div class="card-body">
+              <h3>[Project title]</h3>
+              <p>[One-line summary of the work and your contribution.]</p>
+              <div class="tags"><span>Structures</span><span>FEA</span></div>
+              <a href="#" class="more">View project →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="placeholder">Project photo</div>
+            <div class="card-body">
+              <h3>[Project title]</h3>
+              <p>[One-line summary of the work and your contribution.]</p>
+              <div class="tags"><span>GNC</span><span>Simulink</span></div>
+              <a href="#" class="more">View project →</a>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- ============ GALLERY ============ -->
+      <!-- Each item can be an <img> or a <video>. Click any image to view it larger. -->
+      <section id="gallery" class="section">
+        <p class="eyebrow">03 — GALLERY</p>
+        <h2>From the lab and the launch pad</h2>
+        <div class="gallery">
+          <img src="assets/fk-rob380-poster.jpg" alt="Robot arm in the lab during the ROB 380 forward kinematics demo" loading="lazy">
+          <div class="placeholder">Photo</div>
+          <div class="placeholder">Photo</div>
+          <div class="placeholder">Photo</div>
+          <div class="placeholder">Photo</div>
+          <div class="placeholder">Photo</div>
+        </div>
+      </section>
+
+      <!-- ============ ABOUT ============ -->
+      <section id="about" class="section about">
+        <div class="about-side">
+          <p class="eyebrow">04 — ABOUT</p>
+          <!-- Replace with: <img class="headshot" src="assets/headshot.jpg" alt="Sasha"> -->
+          <div class="placeholder headshot">Headshot</div>
+        </div>
+        <div class="about-main">
+          <h2>[A short headline about you]</h2>
+          <p class="lead">[Your background: degree and school, internships, teams like rocketry or design-build-fly, and the problems that excite you.]</p>
+          <div class="facts">
+            <div><p class="label">EDUCATION</p><p>[Degree, School]</p></div>
+            <div><p class="label">FOCUS</p><p>[Discipline areas]</p></div>
+            <div><p class="label">SOFTWARE</p><p>[SolidWorks, ANSYS…]</p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section id="contact" class="section contact">
+        <p class="eyebrow">05 — CONTACT</p>
+        <h2>Let's build something that flies.</h2>
+        <p class="lead">[Open to full-time roles, internships or collaborations — say what you're after.]</p>
+        <div class="actions center">
+          <a href="mailto:you@example.com" class="btn btn-primary"><!-- EDIT: your email -->
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            Email me
+          </a>
+          <a href="https://www.linkedin.com/" class="btn btn-ghost"><!-- EDIT -->
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>
+            LinkedIn
+          </a>
+          <a href="https://github.com/" class="btn btn-ghost"><!-- EDIT -->
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 19c-4 1.5-4-2-6-2.5M15 21v-3.5a3 3 0 0 0-.9-2.3c3-.3 6-1.5 6-6.5a5 5 0 0 0-1.4-3.5 4.6 4.6 0 0 0-.1-3.5s-1.1-.3-3.6 1.4a12.4 12.4 0 0 0-6.4 0C6.1 1.4 5 1.7 5 1.7a4.6 4.6 0 0 0-.1 3.5A5 5 0 0 0 3.5 8.7c0 5 3 6.2 6 6.5a3 3 0 0 0-.9 2.3V21"/></svg>
+            GitHub
+          </a>
+          <a href="#" class="btn btn-ghost"><!-- EDIT: e.g. assets/resume.pdf -->
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+            Résumé (PDF)
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© <span id="year">2026</span> Sasha</span>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+  </div>
+
+  <!-- Lightbox for gallery images -->
+  <dialog id="lightbox" aria-label="Image viewer">
+    <button type="button" class="close" aria-label="Close">×</button>
+    <img alt="">
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
